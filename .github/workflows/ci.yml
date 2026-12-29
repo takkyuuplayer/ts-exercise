@@ -15,5 +15,5 @@ jobs:
       - run: npm ci
       - run: npm run build --if-present
       - run: npx biome ci . --reporter=github --error-on-warnings
-      - run: npm run depcheck
+      - run: npm run knip
       - run: npm run test
