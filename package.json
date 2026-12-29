@@ -8,7 +8,7 @@
     "test": "set -a && . ./.env && vitest run"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.11",
+    "@biomejs/biome": "^2.6.12",
     "@types/benchmark": "^2.1.5",
     "@types/bunyan": "^1.8.11",
     "@types/express": "^5.0.6",
@@ -24,7 +24,7 @@
     "socket.io-client": "^4.8.4",
     "tmp": "^0.2.7",
     "tsx": "^4.23.16",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2",
     "winston": "^3.19.0"
   },
